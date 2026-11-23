@@ -1,0 +1,32 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "<storage-account-connection-string>",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+
+    "STATE_STORAGE_CONNECTION_STRING": "<storage-account-connection-string>",
+
+    "HUBSPOT_BASE_API": "https://api.hubapi.com",
+    "HUBSPOT_TOKEN_NOVARLO": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/NovarloHubspotToken/)",
+    "HUBSPOT_TOKEN_MILSON": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/MilsonHubspotToken/)",
+    "HUBSPOT_TOKEN_ARLO_PERFORMANCE": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/ArloPerformanceHubspotToken/)",
+    "HUBSPOT_TOKEN_SPENCER_BARR": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/SpencerBarrHubSpotToken/)",
+    "HUBSPOT_TOKEN_AGRITUF": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/AgritufHubSpotToken/)",
+    "HUBSPOT_TOKEN_ARLO_HUB": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/ArloHubHubSpotToken/)",
+
+    "AZURE_SUBSCRIPTION_ID": "9e85df13-33c2-4a08-8765-0915551fd78d",
+    "FABRIC_CAPACITY_RESOURCE_GROUP": "Fabric",
+    "FABRIC_CAPACITY_NAME": "myobprod",
+
+    "FABRIC_WORKSPACE_ID": "<hubspot-fabric-workspace-guid>",
+    "FABRIC_PIPELINE_ITEM_ID": "<hubspot-pipeline-item-guid>",
+
+    "OWNER_USER_PRINCIPAL_NAME": "databridge.8868@arlopartners.com",
+    "OWNER_USER_OBJECT_ID": "2bbfc75a-7fb0-4687-b324-01bc6eea3ab9",
+
+    "CHANGE_THRESHOLD": "15",
+    "MAX_WAIT_MINUTES": "45",
+
+    "COMPANY_KEY": "hubspot"
+  }
+}

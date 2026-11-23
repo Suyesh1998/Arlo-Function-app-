@@ -1,0 +1,28 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "<storage-account-connection-string>",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+
+    "STATE_STORAGE_CONNECTION_STRING": "<storage-account-connection-string>",
+
+    "CIN7_BASE_URL": "https://inventory.dearsystems.com/ExternalApi/v2/",
+    "CIN7_ACCOUNT_ID": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/<cin7-account-id-secret>/)",
+    "CIN7_APPLICATION_KEY": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/<cin7-app-key-secret>/)",
+
+    "AZURE_SUBSCRIPTION_ID": "9e85df13-33c2-4a08-8765-0915551fd78d",
+    "FABRIC_CAPACITY_RESOURCE_GROUP": "Fabric",
+    "FABRIC_CAPACITY_NAME": "cin7prod",
+
+    "FABRIC_WORKSPACE_ID": "<cin7-fabric-workspace-guid>",
+    "FABRIC_PIPELINE_ITEM_ID": "<cin7-pipeline-item-guid>",
+
+    "OWNER_USER_PRINCIPAL_NAME": "databridge.8868@arlopartners.com",
+    "OWNER_USER_OBJECT_ID": "2bbfc75a-7fb0-4687-b324-01bc6eea3ab9",
+
+    "CHANGE_THRESHOLD": "15",
+    "MAX_WAIT_MINUTES": "45",
+
+    "COMPANY_KEY": "novarlo"
+  }
+}

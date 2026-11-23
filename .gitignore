@@ -1,0 +1,20 @@
+# Packaged zips (generated artifacts, not source)
+*.zip
+
+# Local Azure Functions settings (contains real secrets, never commit)
+local.settings.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Azure Functions local artifacts
+bin/
+obj/
+.python_packages/
+
+# OS
+.DS_Store
+Thumbs.db
