@@ -13,6 +13,7 @@
     "HUBSPOT_TOKEN_SPENCER_BARR": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/SpencerBarrHubSpotToken/)",
     "HUBSPOT_TOKEN_AGRITUF": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/AgritufHubSpotToken/)",
     "HUBSPOT_TOKEN_ARLO_HUB": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/ArloHubHubSpotToken/)",
+    "HUBSPOT_TOKEN_VOHL": "@Microsoft.KeyVault(SecretUri=https://<vault-name>.vault.azure.net/secrets/VohlHubSpotToken/)",
 
     "AZURE_SUBSCRIPTION_ID": "9e85df13-33c2-4a08-8765-0915551fd78d",
     "FABRIC_CAPACITY_RESOURCE_GROUP": "Fabric",

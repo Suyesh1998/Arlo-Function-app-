@@ -13,7 +13,7 @@ KEY DIFFERENCE FROM CIN7:
   never fetched (limit=1). So instead of tracking a running total, this
   tracks a single watermark timestamp (`last_known_check_ts`) and asks
   HubSpot directly: "how many records changed since this timestamp?"
-  across every portal x every incremental object type (6 x 8 = 48 calls).
+  across every portal x every incremental object type (7 x 8 = 56 calls).
 
   Per-call failures (e.g. a transient error on one portal/object combo)
   are caught and logged individually rather than failing the whole tick
@@ -63,6 +63,7 @@ _PORTAL_ENV_VAR_MAP = {
     "Spencer_Barr": "HUBSPOT_TOKEN_SPENCER_BARR",
     "Agrituf": "HUBSPOT_TOKEN_AGRITUF",
     "Arlo_Hub": "HUBSPOT_TOKEN_ARLO_HUB",
+    "Vohl": "HUBSPOT_TOKEN_VOHL",
 }
 HUBSPOT_PORTAL_TOKENS: dict = {
     portal_name: os.environ[env_var_name]
@@ -265,11 +266,11 @@ def get_job_status(status_url: str) -> str:
 # ── Function 1: fast pre-check + trigger ────────────────────────────────────
 
 @app.timer_trigger(
-    schedule="0 */30 13-21 * * *",  # UTC — every 30 min, 9am-6pm US/Eastern
-                                    # DURING DAYLIGHT TIME (EDT, UTC-4).
-                                    # Use "0 */30 14-22 * * *" for Standard
-                                    # Time (EST, UTC-5). WEBSITE_TIME_ZONE/TZ
-                                    # aren't supported on Flex Consumption.
+    schedule="0 */30 14-22 * * 1-5",  # UTC, every 30 min, Mon-Fri, 9am-6pm
+                                      # EST (UTC-5). In EDT (from ~2nd Sunday
+                                      # of March) use "0 */30 13-21 * * 1-5".
+                                      # WEBSITE_TIME_ZONE/TZ aren't supported
+                                      # on Flex Consumption.
     arg_name="mytimer",
     run_on_startup=False,
     use_monitor=True,
